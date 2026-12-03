@@ -1,0 +1,18 @@
+Fix for compile.bat on Windows PowerShell 5.1
+
+The original compile.bat wrote Windows paths with backslashes into javac's @sources.txt.
+javac treats backslash as an escape inside argument files, so it removed the separators.
+
+The corrected compile.bat converts C:\folder\file.java into C:/folder/file.java
+before passing the list to javac.
+
+For your already extracted project:
+1. Copy the attached compile.bat into EventPlanner_Integrated_Client_Server
+   (the SAME folder where run_client.bat and run_server.bat are), replacing the old one.
+2. In the existing terminal, make sure you are inside that inner folder.
+3. Run: .\compile.bat
+4. Run: .\run_server.bat
+5. In a new terminal in that same folder run: .\run_client.bat
+
+If you use the corrected full ZIP, extract it and open the extracted folder.
+The corrected ZIP has no extra nested root folder. Run .\compile.bat from there.

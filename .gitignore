@@ -1,0 +1,19 @@
+# Compiled Java files
+out/
+*.class
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
